@@ -1,0 +1,20 @@
+[project]
+name = "tk-pm25-tw"
+version = "0.1.0"
+description = "Tkinter app for Taiwan PM2.5 live data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.2.0",
+]
+
+[project.scripts]
+tk-pm25 = "tk_pm25:main"
+tk_pm25 = "tk_pm25:main"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["tk_pm25.py"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
